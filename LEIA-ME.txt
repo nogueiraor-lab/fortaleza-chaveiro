@@ -1,0 +1,8 @@
+FORTALEZA CHAVEIRO — SITE EM DESENVOLVIMENTO
+
+1. Abra index.html para visualizar localmente.
+2. Mantenha a pasta assets junto com index.html ao publicar.
+3. O bloco pontilhado no cabeçalho está reservado para inserir a logomarca original. Não substitua por uma versão redesenhada.
+4. As imagens são ilustrações geradas para a apresentação e não devem ser apresentadas como fotos reais da equipe ou de serviços executados.
+5. Antes de publicar, confirme se os serviços de cofres e cópias de chaves são efetivamente oferecidos, revise as áreas de atendimento, adicione fotos reais, avaliações verificáveis e formas de pagamento aceitas.
+6. A página ainda precisa ser publicada em uma hospedagem com URL pública HTTPS antes de ser usada como destino do Google Ads.
